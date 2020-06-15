@@ -61,5 +61,15 @@ actions that can only be accomplished when logged in will be marked **L**
 ### 7. Production README 
 -----------------------------
 
-### Bonus 1: 
-  *
+### Bonus 1: Text Messages
+  * site will also send text alerts along with email alerts. 
+
+### Bonus 2: Activism
+  * Location search will also show information on local activist groups who specalize in the user's political interests 
+
+### Bonus 3: Organizations
+  * integrates a special user type "Organizations" 
+  * organizations can be followed by users
+  * Organizations can post information that will appear on following user's feeds
+  * Organizations can send emails and/or texts to following users. 
+
