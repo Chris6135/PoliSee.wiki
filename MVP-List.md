@@ -14,15 +14,19 @@ actions that can only be accomplished when logged in will be marked **L**
   * Uses [Google Civics API](https://developers.google.com/civic-information)
   * Users can search for representatives by their address or zip code. 
   * Users can filter the search by level of government
+    * Local
+    * County
+    * State
+    * Federal
   * User can filter the search by their interests 
   * Site will track how often searches with similar interests have been made in the user's local area. 
   * Shows basic info on filtered representatives  
-  * * Name
-  * * Office(political party)
-  * * Photo
-  * * Mailing Adddress
-  * * Email
-  * * Phone Number
+    * Name
+    * Office(political party)
+    * Photo
+    * Mailing Adddress
+    * Email
+    * Phone Number
  
 ### 4 Representative Info Page 
   * Uses 
