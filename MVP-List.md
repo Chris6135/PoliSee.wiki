@@ -55,8 +55,8 @@ actions that can only be accomplished when logged in will be marked **L**
   * Shows news stories related to all saved representatives.  
   * Filters news stories by political-interests
   * shows pinned info 
-    *ongoing important political events
-    *upcoming elections. 
+    * ongoing important political events
+    * upcoming elections. 
   
 ### 7. Production README 
 -----------------------------
