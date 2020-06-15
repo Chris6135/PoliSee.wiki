@@ -1,8 +1,8 @@
 
-  * **Team Lead- Chris Simons**
-  * **Flex - Akif Saifi**
-  * **Frontend Lead - Megan McNulty**
-  * **Backend Lead - Eric Smith**
+                                           **Team Lead- Chris Simons**
+                                              **Flex - Akif Saifi**
+                                        **Frontend Lead - Megan McNulty**
+                                          **Backend Lead - Eric Smith**
 
 
 
