@@ -6,20 +6,20 @@ actions that can only be accomplished when logged in will be marked **L**
 
 ### 1. Hosting On Heroku
 
-### 2. Auth (2 days.)
+### 2. Auth
   * Users can sign up, be signed in, log out, and be able to resign in with the original information.
   * The site contains a splash, login page, and sign up page. 
 
-### 3. Representative Search (3 days.)
+### 3. Representative Search
   * Uses [Google Civics API](https://developers.google.com/civic-information)
   * Users can search for representatives by their address or zip code. 
   * Users can filter the search by level of government
   * User can filter the search by their interests 
   * Site will track how often searches with similar interests have been made in the user's local area.  
  
-### 4 User Page (2 days.)
+### 4 User Page 
   
-### 7. Production README (.5 days)
+### 7. Production README 
 -----------------------------
 
 ### Bonus 1: 
