@@ -19,6 +19,10 @@ actions that can only be accomplished when logged in will be marked **L**
     * State
     * Federal
   * User can filter the search by their interests 
+    * Education
+    * Criminal Justice
+    * Environment 
+    * Healthcare
   * Site will track how often searches with similar interests have been made in the user's local area. 
   * Shows basic info on filtered representatives  
     * Name
@@ -27,9 +31,32 @@ actions that can only be accomplished when logged in will be marked **L**
     * Mailing Adddress
     * Email
     * Phone Number
+  * Gives general information about the political history of the district. 
  
 ### 4 Representative Info Page 
-  * Uses 
+  * Uses various APIs to gather necessary information.
+  * Shows representative's voting history. 
+  * shows recent news regarding the representative 
+  * shows how long the Representative has served in office.
+  * shows when the representative is up for re-election. 
+
+### 5 User Edit Page
+  * Available only to the current logged in user
+  * The user can edit their user information. 
+  * The user can edit their political interests
+  * The user can view their saved representatives
+    * the user can remove, or change the save state of the Representative (watched/contact)
+  * The user can set up automated emails to contact them with saved representative information. 
+    * Automated emails will include all saved-contact representatives
+    * user can create custom email lists. 
+
+### 6 User feed Page
+  * Logged in users will be directed to a user-feed page instead of the splash page as root. 
+  * Shows news stories related to all saved representatives.  
+  * Filters news stories by political-interests
+  * shows pinned info 
+    *ongoing important political events
+    *upcoming elections. 
   
 ### 7. Production README 
 -----------------------------
