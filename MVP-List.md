@@ -15,9 +15,17 @@ actions that can only be accomplished when logged in will be marked **L**
   * Users can search for representatives by their address or zip code. 
   * Users can filter the search by level of government
   * User can filter the search by their interests 
-  * Site will track how often searches with similar interests have been made in the user's local area.  
+  * Site will track how often searches with similar interests have been made in the user's local area. 
+  * Shows basic info on filtered representatives  
+  * * Name
+  * * Office(political party)
+  * * Photo
+  * * Mailing Adddress
+  * * Email
+  * * Phone Number
  
-### 4 User Page 
+### 4 Representative Info Page 
+  * Uses 
   
 ### 7. Production README 
 -----------------------------
