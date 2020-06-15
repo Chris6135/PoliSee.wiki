@@ -2,6 +2,10 @@
 
 PoliSee is a civic information app that allows users to look up their representatives. Users will provide their address and get a list of political figures sorted by two criteria, level of government, and the interests of the user. The user can select between local, county, state, and federal representatives, and further limit the search results by selecting key interests like education, transportation, and criminal justice. Users will be able to gather further info about each representative and save that Representative to their account. Users will then have access to a feed of news regarding their saved representatives, and be able opt into email reminders containing saved representatives contact info. 
 
+
+***
+
+
 actions that can only be accomplished when logged in will be marked **L**
 
 ### 1. Hosting On Heroku
@@ -41,22 +45,22 @@ actions that can only be accomplished when logged in will be marked **L**
   * shows when the representative is up for re-election. 
 
 ### 5 User Edit Page
-  * Available only to the current logged in user
-  * The user can edit their user information. 
-  * The user can edit their political interests
-  * The user can view their saved representatives
-    * the user can remove, or change the save state of the Representative (watched/contact)
-  * The user can set up automated emails to contact them with saved representative information. 
-    * Automated emails will include all saved-contact representatives
-    * user can create custom email lists. 
+  * Available only to the current logged in user 
+  * The user can edit their user information.  **L**
+  * The user can edit their political interests  **L**
+  * The user can view their saved representatives   **L**
+    * the user can remove, or change the save state of the Representative (watched/contact)  **L**
+  * The user can set up automated emails to contact them with saved representative information.   **L**
+    * Automated emails will include all saved-contact representatives  **L**
+    * user can create custom email lists.  **L**
 
 ### 6 User feed Page
-  * Logged in users will be directed to a user-feed page instead of the splash page as root. 
-  * Shows news stories related to all saved representatives.  
-  * Filters news stories by political-interests
-  * shows pinned info 
-    * ongoing important political events
-    * upcoming elections. 
+  * Logged in users will be directed to a user-feed page instead of the splash page as root.  **L**
+  * Shows news stories related to all saved representatives.   **L**
+  * Filters news stories by political-interests **L**
+  * shows pinned info  **L**
+    * ongoing important political events **L**
+    * upcoming elections.  **L**
   
 ### 7. Production README 
 -----------------------------
